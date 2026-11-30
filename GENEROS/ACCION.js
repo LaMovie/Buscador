@@ -100,7 +100,7 @@ var ACCION = [
   { name: "🍿72 Horas", url: "https://www.dropbox.com/scl/fi/9iptu35v1dw8zr2vchxee/72-HORAS-2026.mp4?rlkey=tzheyldtqugw7ewl2ctl5fbfo&st=cfhao48h&dl=0" },
   { name: "🍿Mortal Kombat 2", url: "https://www.dropbox.com/scl/fi/onx67snle25kt92k4c83q/Mortal-Kombat-II-2026.mp4?rlkey=8hsjj3g0pb7zpzov8wv435rkn&st=xi6ug8id&dl=0" },
   { name: "🍿Anna", url: "https://www.dropbox.com/scl/fi/kxc92j37ilplol4l8bt4b/ANNA-2019.mp4?rlkey=8r43kp4qgctk3o0gptwp9s2ij&st=widnt3l1&dl=0" }, 
-  { NAME: "🍿FURIOSO", URL: "https://pelisflix1.dog/pelicula/the-furious/" },
+  { NAME: "🍿FURIOSO", URL: "https://latino.solo-latino.com/es/detail/movie/ImNeTy3C9c9eOpVh79M82-The-Furious" },
   { NAME: "🍿BORDERLANDS", URL: "https://latino.solo-latino.com/es/detail/movie/tT06q3HHM52YQFyLdL3ID-Borderlands" },
   { NAME: "🍿EL LOBO DE WALL STREET", URL: "https://latino.solo-latino.com/es/detail/movie/68382-The-Wolf-of-Wall-Street" }, 
   { NAME: "🍿CAPITAN AMERICA CIVIL WAR", URL: "https://latino.solo-latino.com/es/detail/movie/69177-Captain-America-Civil-War" },

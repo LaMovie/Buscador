@@ -117,63 +117,22 @@ var SERIES = [
   { name: "🍿Feria", url: "https://u.pcloud.link/publink/show?code=kZe7zb0ZhM3frcxWmmjQrx4vp3qQMLCiavM7#folder=21724266003&tpl=publicfoldergrid" },
   { name: "🍿El Problema De Los 3 Cuerpos", url: "https://u.pcloud.link/publink/show?code=kZe7zb0ZhM3frcxWmmjQrx4vp3qQMLCiavM7#folder=21193801742&tpl=publicfoldergrid" },
   { name: "🍿Avatar The Last AirBender", url: "https://u.pcloud.link/publink/show?code=kZlCub0ZggmeCSMu8AH4eEKOq03YaJEYsQuX#folder=22064707390&tpl=publicfoldergrid" }, 
-   { NAME: "🍿SILO", 
-  URL: "https://pelisflix1.dog/episodio/silo-kiml-1x1/", 
+   { NAME: "🍿12 12 12", 
+  URL: "https://lamovie.la/series/12-12-12-2026/", 
   CAPS: [
-      { cap: "1x01", link: "https://pelisflix1.dog/episodio/silo-kiml-1x1/" }, 
-      { cap: "1x02", link: "https://pelisflix1.dog/episodio/silo-kiml-1x2/" }, 
-      { cap: "1x03", link: "https://pelisflix1.dog/episodio/silo-kiml-1x3/" }, 
-      { cap: "1x04", link: "https://pelisflix1.dog/episodio/silo-kiml-1x4/" }, 
-      { cap: "1x05", link: "https://pelisflix1.dog/episodio/silo-kiml-1x5/" }, 
-      { cap: "1x06", link: "https://pelisflix1.dog/episodio/silo-kiml-1x6/" }, 
-      { cap: "1x07", link: "https://pelisflix1.dog/episodio/silo-kiml-1x7/" }, 
-      { cap: "1x08", link: "https://pelisflix1.dog/episodio/silo-kiml-1x8/" }, 
-      { cap: "1x09", link: "https://pelisflix1.dog/episodio/silo-kiml-1x9/" }, 
-      { cap: "1x10", link: "https://pelisflix1.dog/episodio/silo-kiml-1x10/" }, 
-      { cap: "2x01", link: "https://pelisflix1.dog/episodio/silo-kiml-2x1/" }, 
-      { cap: "2x02", link: "https://pelisflix1.dog/episodio/silo-kiml-2x2/" }, 
-      { cap: "2x03", link: "https://pelisflix1.dog/episodio/silo-kiml-2x3/" }, 
-      { cap: "2x04", link: "https://pelisflix1.dog/episodio/silo-kiml-2x4/" }, 
-      { cap: "2x05", link: "https://pelisflix1.dog/episodio/silo-kiml-2x5/" }, 
-      { cap: "2x06", link: "https://pelisflix1.dog/episodio/silo-kiml-2x6/" }, 
-      { cap: "2x07", link: "https://pelisflix1.dog/episodio/silo-kiml-2x7/" }, 
-      { cap: "2x08", link: "https://pelisflix1.dog/episodio/silo-kiml-2x8/" }, 
-      { cap: "2x09", link: "https://pelisflix1.dog/episodio/silo-kiml-2x9/" }, 
-      { cap: "2x10", link: "https://pelisflix1.dog/episodio/silo-kiml-2x10/" }, 
-      { cap: "3x01", link: "https://pelisflix1.dog/episodio/silo-kiml-3x1/" }, 
-      { cap: "3x02", link: "https://pelisflix1.dog/episodio/silo-kiml-3x2/" }, 
-      { cap: "3x03", link: "https://pelisflix1.dog/episodio/silo-kiml-3x3/" }, 
-      { cap: "3x04", link: "https://pelisflix1.dog/episodio/silo-kiml-3x4/" }, 
-      { cap: "3x05", link: "https://pelisflix1.dog/episodio/silo-kiml-3x5/" }, 
-      { cap: "3x06", link: "https://pelisflix1.dog/episodio/silo-kiml-3x6/" }, 
-      { cap: "3x07", link: "https://pelisflix1.dog/episodio/silo-kiml-3x7/" }, 
-      { cap: "3x08", link: "https://pelisflix1.dog/episodio/silo-kiml-3x8/" }, 
-      { cap: "3x09", link: "https://pelisflix1.dog/episodio/silo-kiml-3x9/" }
+      { cap: "2026", link: "https://lamovie.la/series/12-12-12-2026/" } 
+    ]
+  }, 
+  { NAME: "🍿SILO", 
+  URL: "https://lamovie.la/series/silo-2023", 
+  CAPS: [
+      { cap: "2023", link: "https://lamovie.la/series/silo-2023" }
     ]
   },
   { NAME: "🍿MONARCH", 
-  URL: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x1/", 
+  URL: "https://lamovie.la/series/monarch-legado-de-monstruos-2023", 
   CAPS: [
-      { cap: "1x01", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x1/" }, 
-      { cap: "1x02", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x2/" }, 
-      { cap: "1x03", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x3/" }, 
-      { cap: "1x04", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x4/" }, 
-      { cap: "1x05", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x5/" }, 
-      { cap: "1x06", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x6/" }, 
-      { cap: "1x07", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x7/" }, 
-      { cap: "1x08", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x8/" }, 
-      { cap: "1x09", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x9/" }, 
-      { cap: "1x10", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-1x10/" }, 
-      { cap: "2x01", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x1/" }, 
-      { cap: "2x02", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x2/" }, 
-      { cap: "2x03", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x3/" }, 
-      { cap: "2x04", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x4/" }, 
-      { cap: "2x05", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x5/" }, 
-      { cap: "2x06", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x6/" }, 
-      { cap: "2x07", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x7/" }, 
-      { cap: "2x08", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x8/" }, 
-      { cap: "2x09", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x9/" }, 
-      { cap: "2x10", link: "https://pelisflix1.dog/episodio/monarch-legado-de-monstruos-kyol-2x10/" }
+      { cap: "2023", link: "https://lamovie.la/series/monarch-legado-de-monstruos-2023" }
     ]
   },
   { NAME: "🧋1899", 
@@ -187,12 +146,6 @@ var SERIES = [
       { cap: "1899-6", link: "https://www.dropbox.com/scl/fi/bn1ohc1v910zdxhycwwe8/1899-06.mp4?rlkey=y40khlhgo8kifd0wlzcgz4k0j&st=pele6p5y&dl=0" }, 
       { cap: "1899-7", link: "https://www.dropbox.com/scl/fi/372ligt39jkbgucjmrhl1/1899-07.mp4?rlkey=ef3den841qbdwrtrgdby9i66a&st=c5yg79u0&dl=0" }, 
       { cap: "1899-8", link: "https://www.dropbox.com/scl/fi/hxrlcapb0wvsv10y6vjsf/1899-08.mp4?rlkey=laghr3pc8dj6kpcjr5fla4npx&st=fcwg3wbi&dl=0" }
-    ]
-  }, 
-  { NAME: "🍿12 12 12", 
-  URL: "https://lamovie.la/series/12-12-12-2026/", 
-  CAPS: [
-      { cap: "1x01", link: "https://lamovie.la/series/12-12-12-2026/" } 
     ]
   }, 
   { NAME: "🍿JUEGO DE TRONOS", URL: "https://latino.solo-latino.com/es/detail/drama/uf5jenYNRHVO6dKZpo3JY-Game-of-Thrones-Season-1/1" },
