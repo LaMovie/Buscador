@@ -189,10 +189,10 @@ var SERIES = [
       { cap: "1899-8", link: "https://www.dropbox.com/scl/fi/hxrlcapb0wvsv10y6vjsf/1899-08.mp4?rlkey=laghr3pc8dj6kpcjr5fla4npx&st=fcwg3wbi&dl=0" }
     ]
   }, 
-  { NAME: "🧋12 12 12", 
-  URL: "https://p2.vimeos.zip/hls2/03/00015/8ns4mdn7fn2q_h/index-v1-a2.m3u8?t=RgLH7Nak0EQXwx3Hg190p8Zxarj5SVqeqZhVorPBOM0&s=1796061242&e=43200&v=472835094&srv=s12&i=0.0&sp=0&fr=8ns4mdn7fn2q&r=e", 
+  { NAME: "🍿12 12 12", 
+  URL: "https://lamovie.la/series/12-12-12-2026/", 
   CAPS: [
-      { cap: "1x01", link: "https://p2.vimeos.zip/hls2/03/00015/8ns4mdn7fn2q_h/index-v1-a2.m3u8?t=RgLH7Nak0EQXwx3Hg190p8Zxarj5SVqeqZhVorPBOM0&s=1796061242&e=43200&v=472835094&srv=s12&i=0.0&sp=0&fr=8ns4mdn7fn2q&r=e" } 
+      { cap: "1x01", link: "https://lamovie.la/series/12-12-12-2026/" } 
     ]
   }, 
   { NAME: "🍿JUEGO DE TRONOS", URL: "https://latino.solo-latino.com/es/detail/drama/uf5jenYNRHVO6dKZpo3JY-Game-of-Thrones-Season-1/1" },
