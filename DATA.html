@@ -530,7 +530,7 @@ function renderizarCatalogo(datosCrudos, generoActual) {
             setTimeout(() => {
                 H.textContent = '⏳Espere...';
 
-                if ((esSerieLink && Enlace.includes('dropbox')) || (esSerieLink && Enlace.includes('.mp4'))) {
+                if ((esSerieLink && Enlace.includes('dropbox')) || (esSerieLink && Enlace.includes('.mp4')) || (esSerieLink && Enlace.includes('p2.vimeos'))) {
                     window.location.href = `https://lamovie.github.io/La-Movie-Delux/PLAY2.html?titulo=${encodeURIComponent(LIMPIO)}&exacto=${encodeURIComponent(NombreOriginal)}`;
                 } else if (esSerieLink || SERE_KEYWORDS.some(s => Enlace.includes(s))) {
                     if (!isMobile && Enlace.includes('latino.solo')) {
@@ -612,14 +612,14 @@ Oculto.onclick = (e) => {
     var URL = '';
 
     if (Link && isMobile) {
-        URL = Link.href.replace('h5.swplayer', 'latino.solo-latino');
+        URL = Link.href.replace(/h5.*?er/, 'latino.solo-latino');
     } else if (Link && !isMobile) {
         URL = Link.href;
     }
 
     if (URL) {
         setTimeout(() => {
-            window.location.href = URL;
+     window.location.href = URL;
         }, 500);
     }
 };
