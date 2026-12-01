@@ -159,6 +159,7 @@ var TERROR = [
   },
   { NAME: "🍿DESTINO FINAL", URL: "https://latino.solo-latino.com/es/detail/movie/kL3SvPkWfniVKPIPhXcdc-Final-Destination" },
   { NAME: "🍿EL ABOGADO DEL DIABLO", URL: "https://latino.solo-latino.com/es/detail/movie/98963-The-Devils-Advocate" },
+  { NAME: "🍿CAPERUCITA ROJA", URL: "https://latino.solo-latino.com/es/detail/movie/gNYCINJrnU05blRJMscV7-Red-Riding-Hood" }, 
   { NAME: "🍿NO TE MUEVAS", URL: "https://latino.solo-latino.com/es/detail/movie/RTqRuq5EiUmkylDF6ZaT0-Dont-Move" },
   { NAME: "🍿NO ESTARAS SOLA", URL: "https://latino.solo-latino.com/es/detail/movie/q8t2hkYB5lZlU4sa93Ikh-You-Wont-Be-Alone" },
   { NAME: "🍿LA LEYENDA DEL JINETE SIN CABEZA", URL: "https://latino.solo-latino.com/es/detail/movie/102427-Sleepy-Hollow" },
@@ -180,7 +181,18 @@ var TERROR = [
   { NAME: "🍿BAGMAN", URL: "https://latino.solo-latino.com/es/detail/movie/DRkCE47EZX93bW1ofLkOr-Bagman" },
   { NAME: "🍿EL FINAL DE LA CALLE OAK", URL: "https://latino.solo-latino.com/es/detail/movie/X9rH9eTUzgPa5siJo6qDL-The-End-of-Oak-Street" },
   { NAME: "🍿INSIDIOUS FUERA DEL MAS ALLÁ", URL: "https://latino.solo-latino.com/es/detail/movie/rzfXIC9RfHkQY2e2rNOL2-Insidious-Out-of-the-Further" },
-  { NAME: "🍿RESIDENT EVIL NOCHE CERO", URL: "https://latino.solo-latino.com/es/detail/movie/gUgAOLaq4gw9vddGRKwXW-Resident-Evil" }
+  { NAME: "🍿RESIDENT EVIL NOCHE CERO", URL: "https://latino.solo-latino.com/es/detail/movie/gUgAOLaq4gw9vddGRKwXW-Resident-Evil" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }
 ];
 
 

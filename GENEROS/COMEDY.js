@@ -89,13 +89,16 @@ var COMEDY = [
   { NAME: "🍿SCARY MOVIE", URL: "https://latino.solo-latino.com/es/detail/movie/UXkaj1Os3vuC3CO52Tk9H-Scary-Movie" },
   { NAME: "🍿CHARLIE Y LA FABRICA DE CHOCOLATE", URL: "https://latino.solo-latino.com/es/detail/movie/80269-Charlie-and-the-Chocolate-Factory" },
   { NAME: "🍿SOMBRAS TENEBROSAS", URL: "https://latino.solo-latino.com/es/detail/movie/YzNmJO0YYGOrA2bcnm5oH-Dark-Shadows" },
+  { NAME: "🍿CENICIENTA", URL: "https://latino.solo-latino.com/es/detail/movie/CIfQJ3UETvWzeZR23BYlD-Cinderella" }, 
   { NAME: "🍿COMO PERROS Y GATOS", URL: "https://latino.solo-latino.com/es/detail/movie/xPVSwbudizNg2RMuWCnpF-Cats--Dogs" },
+  { NAME: "🍿MINI ESPIAS", URL: "https://latino.solo-latino.com/es/detail/movie/CXTuktWozTSIbcnXDYgi7-Spy-Kids" }, 
   { NAME: "🍿EL GATO", URL: "https://latino.solo-latino.com/es/detail/movie/Nm7iH5xmSwwB8zpJO2ERg-The-Cat-in-the-Hat" },
   { NAME: "🍿JUEGO DE GEMELAS", URL: "https://latino.solo-latino.com/es/detail/movie/97327-The-Parent-Trap" },
   { NAME: "🍿LA MASCARA", URL: "https://latino.solo-latino.com/es/detail/movie/GUBlcU15ISrJnsstg9Gh3-The-Mask" },
   { NAME: "🍿AMERICAN PIE", URL: "https://latino.solo-latino.com/es/detail/movie/68491-American-Pie" },
   { NAME: "🍿NO ES OTRA TONTA PELICULA AMERICANA", URL: "https://latino.solo-latino.com/es/detail/movie/107340-Not-Another-Teen-Movie" },
   { NAME: "🍿HAROLD Y EL LAPIZ PURPURA", URL: "https://latino.solo-latino.com/es/detail/movie/kPjR2YCEkvIhhGTcfNUPF-Harold-and-the-Purple-Crayon" },
+  { NAME: "🍿EL OSO YOGUI", URL: "https://latino.solo-latino.com/es/detail/movie/D8M9YvhvcCtsLCDAeX9El-Yogi-Bear" }, 
   { NAME: "🍿JUMANJI", URL: "https://latino.solo-latino.com/es/detail/movie/WSn4hLWmK8uy4BFEb6RaG-Jumanji-Welcome-to-the-Jungle" },
   { NAME: "🍿KUNG FUSION", URL: "https://latino.solo-latino.com/es/detail/movie/964ysd1ifmsHwYRZ7x56H-Kung-Fu-Hustle" },
   { NAME: "🍿CHIQUITO PERO PELIGROSO", URL: "https://latino.solo-latino.com/es/detail/movie/wvdfnOsX1hsHtDYnfM40y-Little-Man" },
@@ -112,7 +115,16 @@ var COMEDY = [
   { NAME: "🍿Y DONDE ESTAN LAS RUBIAS", URL: "https://latino.solo-latino.com/es/detail/movie/6AWoQRYo5hNh5YsCGoCym-White-Chicks" },
   { NAME: "🍿DESNUDO", URL: "https://latino.solo-latino.com/es/detail/movie/E9iUOeHO8OMLc52eOKpjW-Naked" },
   { NAME: "🍿JUNTOS Y REVUELTOS", URL: "https://latino.solo-latino.com/es/detail/movie/JMVrcy39n5GAFHCxrwUuW-Blended" }, 
-  { NAME: "🍿AIDA Y VUELTA", URL: "https://latino.solo-latino.com/es/detail/movie/KUPJmrehxaarV3EMMXFxG-Aida-the-Movie" }
+  { NAME: "🍿AIDA Y VUELTA", URL: "https://latino.solo-latino.com/es/detail/movie/KUPJmrehxaarV3EMMXFxG-Aida-the-Movie" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }
 ];
 
 
