@@ -175,6 +175,7 @@ var SERIES = [
   { NAME: "🍿ALGO TERRIBLE ESTA A PUNTO DE SUCEDER", URL: "https://latino.solo-latino.com/es/detail/drama/cBb8QFEOuq8D9RjT861fQ-Something-Very-Bad-Is-Going-to-Happen/1" },
   { NAME: "🍿ONE PIECE LIVE ACTION", URL: "https://latino.solo-latino.com/es/detail/drama/1c257F3xS5x26ncKmMq28-One-Piece-Season-2" },
   { NAME: "🍿CITADEL DIANA", URL: "https://latino.solo-latino.com/es/detail/drama/PJSWILED66TnpfaegMxqF-Citadel-Diana/1" },
+  { NAME: "🍿EL SEÑOR DE LOS CIELOS", URL: "https://latino.solo-latino.com/es/detail/drama/kfbCzob4Pb3GnjEa5slgT-El-Se%C3%B1or-de-los-Cielos-season-1/1" }, 
   { NAME: "🍿LA VIUDA NEGRA", URL: "https://latino.solo-latino.com/es/detail/drama/Uo2WAj5zzvTCV1ErTOTyC-La-Viuda-Negra-Season-1/1" },
   { NAME: "🍿LAS MUÑECAS DE LA MAFIA ", URL: "https://latino.solo-latino.com/es/detail/drama/tOlEbmF7AiZvZVJi30tBB-The-Mafia-Dolls-Season-1" },
   { NAME: "🍿TWISTED METAL", URL: "https://latino.solo-latino.com/es/detail/drama/GlgS2LB0gZcAn2Ayurcfv-Twisted-Metal/1" },
@@ -194,7 +195,18 @@ var SERIES = [
   { NAME: "🍿ANILLOS DE PODER 3", URL: "https://latino.solo-latino.com/es/detail/drama/2VBnz0UzzpaCRcXukivQu-The-Lord-of-the-Rings-The-Rings-of-Power-Season-3/1" },
   { NAME: "🍿MIDNIGHT TEXAS", URL: "https://latino.solo-latino.com/es/detail/drama/rGmQV9LfKl8drtny18uF8-Midnight-Texas-Season-1" }, 
   { NAME: "🍿12 MONOS", URL: "https://latino.solo-latino.com/es/detail/drama/iOFSIAKPPZTwonrKRBR61-12-Monkeys-Season-1" }, 
-  { NAME: "🍿THE MAGICIANS", URL: "https://latino.solo-latino.com/es/detail/drama/uJ7hcxJeqCxEYAZZMxuO9-The-Magicians-Season-1/1" }
+  { NAME: "🍿THE MAGICIANS", URL: "https://latino.solo-latino.com/es/detail/drama/uJ7hcxJeqCxEYAZZMxuO9-The-Magicians-Season-1/1" }, 
+  { NAME: "🍿PERCY JACKSON", URL: "https://latino.solo-latino.com/es/detail/drama/SErAU8j2aWNJPBdgt5j3n-Percy-Jackson-and-the-Olympians" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }
 ];
 
 
