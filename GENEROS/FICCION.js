@@ -199,7 +199,7 @@ var FICCION = [
   { NAME: "🍿CAOS", URL: "https://latino.solo-latino.com/es/detail/movie/qVjlrm7G3IhZuHx741gja-Chaos-Walking" }, 
   { NAME: "🍿ANT MAN", URL: "https://latino.solo-latino.com/es/detail/movie/Z16ZR4tEKIhPBBldMKDLW-Ant-Man" }, 
   { NAME: "🍿CLAYFACE", URL: "https://latino.solo-latino.com/es/detail/movie/vES6QxwxPUbUThL6hjqam-Clayface" }, 
-  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿EBENEZER", URL: "https://latino.solo-latino.com/es/detail/movie/wkQ7zXYkmNRf2j2RqMIBg-Ebenezer" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
