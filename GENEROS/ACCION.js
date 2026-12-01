@@ -165,7 +165,19 @@ var ACCION = [
   { NAME: "🍿EXPEND4BLES", URL: "https://latino.solo-latino.com/es/detail/movie/wBhSnS0oAQGDZqb6fUv9Z-Expend4bles" },
   { NAME: "🍿HITMAN", URL: "https://latino.solo-latino.com/es/detail/movie/j9ePumY9kUqDL6IjI932e-Hitman" },
   { NAME: "🍿RESIDENT EVIL NOCHE CERO", URL: "https://latino.solo-latino.com/es/detail/movie/gUgAOLaq4gw9vddGRKwXW-Resident-Evil" },
-  { NAME: "🍿LA MANGOSTA", URL: "https://latino.solo-latino.com/es/detail/movie/7sXMA0RXsWBuaYDJDvCum-The-Mongoose" }
+  { NAME: "🍿LA MANGOSTA", URL: "https://latino.solo-latino.com/es/detail/movie/7sXMA0RXsWBuaYDJDvCum-The-Mongoose" }, 
+  { NAME: "🍿STREET FIGHTER", URL: "https://latino.solo-latino.com/es/detail/movie/kHVMXSdkBAJOHIYUj6MHQ-Street-Fighter" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿", URL: "" }
 ];
 
 
