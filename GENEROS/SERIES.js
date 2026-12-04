@@ -5,7 +5,7 @@ var SERIES = [
   { name: "🍿911", url: "https://drive.google.com/file/d/1lqTiLDezenKB_6ZKfYO1MX22hLkBA-sH/view?usp=drivesdk" },
   { name: "🍿El Juego Del Calamar 2", url: "https://drive.google.com/drive/folders/1QHu4Br2gxdwj66KrlGPO-oE5vuuJugEp" },
   { name: "🍿Salem", url: "https://drive.google.com/drive/folders/1VQKqWevYKGLTXaoYMUdCWuSJVxZf-8kq" },
-  { name: "🍿Aida Full", url: "https://lamovie.github.io/AIDA-FULL/" },
+  { name: "🍿Aida Full", url: "https://lamovie.github.io/CONTENIDO/AIDA.html" },
   { name: "🍿Tierra De Mafia", url: "https://drive.google.com/drive/folders/1Bi7i07BAjikDaeiQZ8AF7vi0IOIYwni1" },
   { name: "🍿El Juego Del Calamar 3", url: "https://drive.google.com/drive/folders/1dToU2efDj6Oh7F9W1l23-6Q7tuIwAAu7" },
   { name: "🍿Sandman 2", url: "https://drive.google.com/drive/folders/1oHFSPz7MQA33vY6KuJB5M-edY7nYyniG" },
