@@ -117,25 +117,7 @@ var SERIES = [
   { name: "🍿Feria", url: "https://u.pcloud.link/publink/show?code=kZe7zb0ZhM3frcxWmmjQrx4vp3qQMLCiavM7#folder=21724266003&tpl=publicfoldergrid" },
   { name: "🍿El Problema De Los 3 Cuerpos", url: "https://u.pcloud.link/publink/show?code=kZe7zb0ZhM3frcxWmmjQrx4vp3qQMLCiavM7#folder=21193801742&tpl=publicfoldergrid" },
   { name: "🍿Avatar The Last AirBender", url: "https://u.pcloud.link/publink/show?code=kZlCub0ZggmeCSMu8AH4eEKOq03YaJEYsQuX#folder=22064707390&tpl=publicfoldergrid" }, 
-   { NAME: "🍿12 12 12", 
-  URL: "https://lamovie.la/series/12-12-12-2026/", 
-  CAPS: [
-      { cap: "2026", link: "https://lamovie.la/series/12-12-12-2026/" } 
-    ]
-  }, 
-  { NAME: "🍿SILO", 
-  URL: "https://lamovie.la/series/silo-2023", 
-  CAPS: [
-      { cap: "2023", link: "https://lamovie.la/series/silo-2023" }
-    ]
-  },
-  { NAME: "🍿MONARCH", 
-  URL: "https://lamovie.la/series/monarch-legado-de-monstruos-2023", 
-  CAPS: [
-      { cap: "2023", link: "https://lamovie.la/series/monarch-legado-de-monstruos-2023" }
-    ]
-  },
-  { NAME: "🧋1899", 
+   { NAME: "🧋1899", 
   URL: "https://www.dropbox.com/scl/fi/z45vdjqygxqv0fqe9tf1h/1899-01.mp4?rlkey=shwkvrmjplsthnxaz6ng7wjm3&st=w09o48hs&dl=0", 
   CAPS: [
       { cap: "1899-1", link: "https://www.dropbox.com/scl/fi/z45vdjqygxqv0fqe9tf1h/1899-01.mp4?rlkey=shwkvrmjplsthnxaz6ng7wjm3&st=w09o48hs&dl=0" }, 
