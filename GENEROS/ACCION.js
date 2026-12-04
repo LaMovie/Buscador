@@ -134,6 +134,7 @@ var ACCION = [
   { NAME: "🍿LA GRAN MURALLA", URL: "https://latino.solo-latino.com/es/detail/movie/zn3DSr4KPsnjPP1uPW8Zr-The-Great-Wall" },
   { NAME: "🍿KUNG FUSION", URL: "https://latino.solo-latino.com/es/detail/movie/964ysd1ifmsHwYRZ7x56H-Kung-Fu-Hustle" },
   { NAME: "🍿EL PRINCIPE DE PERSIA", URL: "https://latino.solo-latino.com/es/detail/movie/APY183SKZDO5PRIlgyXNZ-Prince-of-Persia-The-Sands-of-Time" },
+  { NAME: "🍿EL GUARDAESPALDA", URL: "https://latino.solo-latino.com/es/detail/movie/RGxsoph8rbb5TOe8HtOrh-The-Bodyguard" }, 
   { NAME: "🍿EL GRAN GATSBY", URL: "https://latino.solo-latino.com/es/detail/movie/80007-The-Great-Gatsby" },
   { NAME: "🍿THE GAME", URL: "https://latino.solo-latino.com/es/detail/movie/plKfzgLW9OsKep3UnZCfG-The-Game" },
   { NAME: "🍿HABIA UNA VEZ EN HOLLYWOOD", URL: "https://latino.solo-latino.com/es/detail/movie/68224-Once-Upon-a-Time-In-Hollywood" }, 
