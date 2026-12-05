@@ -85,6 +85,13 @@ var SERIES = [
   { name: "🍿Feria", url: "https://u.pcloud.link/publink/show?code=kZe7zb0ZhM3frcxWmmjQrx4vp3qQMLCiavM7#folder=21724266003&tpl=publicfoldergrid" },
   { name: "🍿El Problema De Los 3 Cuerpos", url: "https://u.pcloud.link/publink/show?code=kZe7zb0ZhM3frcxWmmjQrx4vp3qQMLCiavM7#folder=21193801742&tpl=publicfoldergrid" },
   { name: "🍿Avatar The Last AirBender", url: "https://u.pcloud.link/publink/show?code=kZlCub0ZggmeCSMu8AH4eEKOq03YaJEYsQuX#folder=22064707390&tpl=publicfoldergrid" }, 
+   { NAME: "🧋DRACULA", URL: "https://archive.org/download/moonfall-2022_202609/Dracula%2001.mp4", 
+   CAPS: [
+      { cap: "1x01", link: "https://archive.org/download/moonfall-2022_202609/Dracula%2001.mp4" }, 
+      { cap: "1x02", link: "https://archive.org/download/moonfall-2022_202609/Dracula%2002.mp4" }, 
+      { cap: "1x03", link: "https://archive.org/download/moonfall-2022_202609/Dracula%2003.mp4" }
+     ]
+   }, 
    { NAME: "🧋1899", 
   URL: "https://www.dropbox.com/scl/fi/z45vdjqygxqv0fqe9tf1h/1899-01.mp4?rlkey=shwkvrmjplsthnxaz6ng7wjm3&st=w09o48hs&dl=0", 
   CAPS: [
