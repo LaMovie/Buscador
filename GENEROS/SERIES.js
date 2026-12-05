@@ -23,7 +23,7 @@ var SERIES = [
   { NAME: "🍿DEBRIS", URL: "https://latino.solo-latino.com/es/detail/drama/09iln4XXuJhYL2fhhUBIo-Debris/1" },
   { NAME: "🍿THE BOROUGHS", URL: "https://latino.solo-latino.com/es/detail/drama/6fXNBDCGhUAZwbIOKiOG2-The-Boroughs-Season-1/1" }, 
   { NAME: "🍿BODYGUARD", URL: "https://latino.solo-latino.com/es/detail/drama/gdUrQacioe1SFX47FbfZl-Bodyguard-Season-1/1" },
-  { NAME: "🍿DRACULA", URL: "https://latino.solo-latino.com/es/detail/drama/1uacvqUvrR8Z6UNddaw7O-Dracula/1" },
+  { NAME: "🍿DRĂCULEA", URL: "https://latino.solo-latino.com/es/detail/drama/1uacvqUvrR8Z6UNddaw7O-Dracula/1" },
   { NAME: "🍿GLITCH", URL: "https://latino.solo-latino.com/es/detail/drama/bLXMtUWfmq8qpYgtPaoVS-Glitch-Season-1" },
   { NAME: "🍿OCTOBER FACTION", URL: "https://latino.solo-latino.com/es/detail/drama/RsnXH54lbscEWYtyJ9vx4-October-Faction%5BAudio-Latino%5D/1" },
   { NAME: "🍿EL VECINO", URL: "https://latino.solo-latino.com/es/detail/drama/NiQKnwxfoK2SiHGgiz6gc-The-Neighbor-Season-1" },
