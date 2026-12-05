@@ -154,6 +154,7 @@ var SERIES = [
   { NAME: "🍿12 MONOS", URL: "https://latino.solo-latino.com/es/detail/drama/iOFSIAKPPZTwonrKRBR61-12-Monkeys-Season-1" }, 
   { NAME: "🍿THE MAGICIANS", URL: "https://latino.solo-latino.com/es/detail/drama/uJ7hcxJeqCxEYAZZMxuO9-The-Magicians-Season-1/1" }, 
   { NAME: "🍿PERCY JACKSON", URL: "https://latino.solo-latino.com/es/detail/drama/SErAU8j2aWNJPBdgt5j3n-Percy-Jackson-and-the-Olympians" }, 
+  { NAME: "🍿DARK MATTER", URL: "https://latino.solo-latino.com/es/detail/drama/fHiTJzV8tdQjbb0aAvU6F-Dark-Matter-Season-1/1" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
