@@ -137,6 +137,7 @@ var ACCION = [
   { NAME: "🍿EL GUARDAESPALDA", URL: "https://latino.solo-latino.com/es/detail/movie/RGxsoph8rbb5TOe8HtOrh-The-Bodyguard" }, 
   { NAME: "🍿EL GRAN GATSBY", URL: "https://latino.solo-latino.com/es/detail/movie/80007-The-Great-Gatsby" },
   { NAME: "🍿THE GAME", URL: "https://latino.solo-latino.com/es/detail/movie/plKfzgLW9OsKep3UnZCfG-The-Game" },
+  { NAME: "🍿KNOCK KNOCK", URL: "https://latino.solo-latino.com/es/detail/movie/pAcUKgRPWTOa2zLgAVDL3-Knock-Knock" },
   { NAME: "🍿HABIA UNA VEZ EN HOLLYWOOD", URL: "https://latino.solo-latino.com/es/detail/movie/68224-Once-Upon-a-Time-In-Hollywood" }, 
   { NAME: "🍿EL ULTIMO SAMURAI", URL: "https://latino.solo-latino.com/es/detail/movie/x7rSlYnw67bz2ljGyAstW-The-Last-Samurai" },
   { NAME: "🍿KILL BILL", URL: "https://latino.solo-latino.com/es/detail/movie/MP8fn07TJ7FzW65t9cO09-Kill-Bill-Vol-1" },
