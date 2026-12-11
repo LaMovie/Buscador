@@ -27,7 +27,6 @@ var ANIME = [
   { NAME: "🍿RICK & MORTY", URL: "https://latino.solo-latino.com/es/detail/drama/VQRdS4ao3KyRBKDYFfrRo-Rick-and-Morty-Season-1/1" },
   { NAME: "🍿PINOCHO", URL: "https://latino.solo-latino.com/es/detail/movie/4JaylHzVZXrzM1I91yXeF-Buratino" },
   { NAME: "🍿RECORD OF RAGNAROK", URL: "https://latino.solo-latino.com/es/detail/drama/Gkg8pvyfX1d80dEYMbuUw-Record-of-Ragnarok/1" },
-  { NAME: "🍿FUTURAMA", URL: "https://latino.solo-latino.com/es/detail/drama/tHa42lElZ3P8PDRyZbtEo-Futurama-Season-1/1" },
   { NAME: "🍿SUPER CROOKS", URL: "https://latino.solo-latino.com/es/detail/drama/JdWlTxzgvbK4ulIIu0tA1-Super-Crooks%5BAudio-Latino%5D/1" },
   { NAME: "🍿HOTEL TRANSYLVANIA", URL: "https://latino.solo-latino.com/es/detail/movie/Ny53nxMdWNgPuA4qXTv6g-Hotel-Transylvania" },
   { NAME: "🍿HOTEL TRANSYLVANIA LA SERIE", URL: "https://latino.solo-latino.com/es/detail/drama/vXiGOkbqKSsLS3XQCb8ri-Hotel-Transylvania-Season-1/1" },
