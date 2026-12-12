@@ -9,6 +9,7 @@ var SERIES = [
   { name: "🍿See 3", url: "https://drive.google.com/drive/folders/1EtGQjuEpTpYLFw3CyzhyTUEOO8vO5L_I?usp=drive_link" },
   { name: "🍿Dr Brain", url: "https://drive.google.com/drive/folders/1mr2LJZ9RQM6_DwFVovGwKFrZ4LBiRCgb" },
   { name: "🍿Heroes", url: "https://lamovie.github.io/CONTENIDO/HEROES.html" },
+  { name: "🍿His Dark Materials 🇲🇽", url: "https://lamovie.github.io/CONTENIDO/H-D-M.html" },
   { name: "🍿911", url: "https://drive.google.com/file/d/1lqTiLDezenKB_6ZKfYO1MX22hLkBA-sH/view?usp=drivesdk" },
   { NAME: "🍿LA RUEDA DEL TIEMPO", URL: "https://latino.solo-latino.com/es/detail/drama/8z3uemUikxOOgvYqvp6Da-The-Wheel-of-Time-Season-1" },
   { NAME: "🍿EL JUEGO DEL CALAMAR", URL: "https://latino.solo-latino.com/es/detail/drama/79n4BcdNCorpQEbNHcKwN-Squid-Game-Season-1" },
