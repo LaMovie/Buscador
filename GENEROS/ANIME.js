@@ -108,7 +108,7 @@ var ANIME = [
   { NAME: "🍿BLEACH", URL: "https://latino.solo-latino.com/es/detail/drama/bKGYaTRpV2zcXU5tIVAhw-Bleach/1" }, 
   { NAME: "🍿ALADDIN", URL: "https://latino.solo-latino.com/es/detail/movie/uymCdIIYP8qt0xLQIZ2YZ-Aladdin" }, 
   { NAME: "🍿BASS MACHINA", URL: "https://latino.solo-latino.com/es/detail/drama/SlPQczoyWpAkfBUwDn4JU-Bass-X-Machina/1" }, 
-  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿LAS LOCURAS DEL EMPERADOR KUZCO", URL: "https://latino.solo-latino.com/es/detail/movie/avUX83OXYUzUXlIiYMWmb-The-Emperors-New-Groove" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
