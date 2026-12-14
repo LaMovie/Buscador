@@ -179,7 +179,7 @@ var TERROR = [
   { NAME: "🍿WHISTLE", URL: "https://latino.solo-latino.com/es/detail/movie/whgyiD6nbgu8efKK8cBmM-Whistle" },
   { NAME: "🍿GOTHIKA", URL: "https://latino.solo-latino.com/es/detail/movie/XOlDGZf80FvDobcUCo3FT-Gothika" },
   { NAME: "🍿BAGMAN", URL: "https://latino.solo-latino.com/es/detail/movie/DRkCE47EZX93bW1ofLkOr-Bagman" },
-  { NAME: "🍿EL FINAL DE LA CALLE OAK", URL: "https://latino.solo-latino.com/es/detail/movie/hHoSRmJsZ47Z7SwlwvJPk-Insidious" },
+  { NAME: "🍿EL FINAL DE LA CALLE OAK", URL: "https://latino.solo-latino.com/es/detail/movie/X9rH9eTUzgPa5siJo6qDL-The-End-of-Oak-Street" },
   { NAME: "🍿INSIDIOUS", URL: "https://latino.solo-latino.com/es/detail/movie/hHoSRmJsZ47Z7SwlwvJPk-Insidious" },
   { NAME: "🍿RESIDENT EVIL NOCHE CERO", URL: "https://latino.solo-latino.com/es/detail/movie/gUgAOLaq4gw9vddGRKwXW-Resident-Evil" }, 
   { NAME: "🍿", URL: "" }, 
