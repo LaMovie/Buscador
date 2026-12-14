@@ -109,7 +109,7 @@ var ANIME = [
   { NAME: "🍿ALADDIN", URL: "https://latino.solo-latino.com/es/detail/movie/uymCdIIYP8qt0xLQIZ2YZ-Aladdin" }, 
   { NAME: "🍿BASS MACHINA", URL: "https://latino.solo-latino.com/es/detail/drama/SlPQczoyWpAkfBUwDn4JU-Bass-X-Machina/1" }, 
   { NAME: "🍿LAS LOCURAS DEL EMPERADOR KUZCO", URL: "https://latino.solo-latino.com/es/detail/movie/avUX83OXYUzUXlIiYMWmb-The-Emperors-New-Groove" }, 
-  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿EL GIGANTE DE HIERRO", URL: "https://latino.solo-latino.com/es/detail/movie/3SHwg7YvGI416VFGgyMQH-The-Iron-Giant" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
