@@ -111,7 +111,7 @@ var ANIME = [
   { NAME: "🍿BASS MACHINA", URL: "https://latino.solo-latino.com/es/detail/drama/SlPQczoyWpAkfBUwDn4JU-Bass-X-Machina/1" }, 
   { NAME: "🍿LAS LOCURAS DEL EMPERADOR KUZCO", URL: "https://latino.solo-latino.com/es/detail/movie/avUX83OXYUzUXlIiYMWmb-The-Emperors-New-Groove" }, 
   { NAME: "🍿EL GIGANTE DE HIERRO", URL: "https://latino.solo-latino.com/es/detail/movie/3SHwg7YvGI416VFGgyMQH-The-Iron-Giant" }, 
-  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿THE LOONEY TUNES", URL: "https://latino.solo-latino.com/es/detail/drama/yoxubwq06T8G9Ed7kGR50-The-Looney-Tunes-Show-Season-1/1" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
