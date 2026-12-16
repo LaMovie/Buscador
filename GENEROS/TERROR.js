@@ -165,6 +165,7 @@ var TERROR = [
   { NAME: "🍿LA LEYENDA DEL JINETE SIN CABEZA", URL: "https://latino.solo-latino.com/es/detail/movie/102427-Sleepy-Hollow" },
   { NAME: "🍿SAW", URL: "https://latino.solo-latino.com/es/detail/movie/77eFNch11XsTdsSbqAymY-Saw" },
   { NAME: "🍿ARRASTRAME AL INFIERNO", URL: "https://latino.solo-latino.com/es/detail/movie/usc2NlT8eeFSIZW5rnK82-Drag-Me-to-Hell" },
+  { NAME: "🍿EL HOMBRE DEL SACO", URL: "https://latino.solo-latino.com/es/detail/movie/eSqA3AXw4e0Qb4NrLP6mA-The-Boogeyman-The-Origin-of-the-Myth" }, 
   { NAME: "🍿LA ISLA SINIESTRA", URL: "https://latino.solo-latino.com/es/detail/movie/65242-Shutter-Island" },
   { NAME: "🍿ESPEJOS", URL: "https://latino.solo-latino.com/es/detail/movie/LbzbLwGg44e3dWkMzeySm-Mirrors" },
   { NAME: "🍿SILENT HILL", URL: "https://latino.solo-latino.com/es/detail/movie/hYVaZg8X1RXjwx6ntM17S-Silent-Hill-Season-1" },
