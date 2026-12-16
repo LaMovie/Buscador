@@ -182,6 +182,7 @@ var TERROR = [
   { NAME: "🍿EL FINAL DE LA CALLE OAK", URL: "https://latino.solo-latino.com/es/detail/movie/X9rH9eTUzgPa5siJo6qDL-The-End-of-Oak-Street" },
   { NAME: "🍿INSIDIOUS", URL: "https://latino.solo-latino.com/es/detail/movie/hHoSRmJsZ47Z7SwlwvJPk-Insidious" },
   { NAME: "🍿RESIDENT EVIL NOCHE CERO", URL: "https://latino.solo-latino.com/es/detail/movie/gUgAOLaq4gw9vddGRKwXW-Resident-Evil" }, 
+  { NAME: "🍿28 DIAS DESPUES", URL: "https://latino.solo-latino.com/es/detail/movie/YB8nbAjwPHSiwGP4aCLNQ-28-Years-Later-The-Bone-Temple" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 

@@ -207,7 +207,7 @@ var FICCION = [
   { NAME: "🍿EBENEZER", URL: "https://latino.solo-latino.com/es/detail/movie/wkQ7zXYkmNRf2j2RqMIBg-Ebenezer" }, 
   { NAME: "🍿WOLVERINE", URL: "https://latino.solo-latino.com/es/detail/movie/qaQ2j0ZQWjWA60MHVJDR5-X-Men-Origins-Wolverine" }, 
   { NAME: "🍿SOY LEYENDA", URL: "https://latino.solo-latino.com/es/detail/movie/L7q9fZZ2qKDtyfmBfKK3I-I-Am-Legend" }, 
-  { NAME: "🍿28 DIAS DESPUES", URL: "https://latino.solo-latino.com/es/detail/movie/YB8nbAjwPHSiwGP4aCLNQ-28-Years-Later-The-Bone-Temple" }, 
+  { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
