@@ -169,7 +169,7 @@ var ACCION = [
   { NAME: "🍿RESIDENT EVIL NOCHE CERO", URL: "https://latino.solo-latino.com/es/detail/movie/gUgAOLaq4gw9vddGRKwXW-Resident-Evil" },
   { NAME: "🍿LA MANGOSTA", URL: "https://latino.solo-latino.com/es/detail/movie/7sXMA0RXsWBuaYDJDvCum-The-Mongoose" }, 
   { NAME: "🍿STREET FIGHTER", URL: "https://latino.solo-latino.com/es/detail/movie/kHVMXSdkBAJOHIYUj6MHQ-Street-Fighter" }, 
-  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿SACRIFICIO", URL: "https://latino.solo-latino.com/es/detail/movie/0fXKGLxHlWHjodWBDWzVZ-Sacrifice" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
