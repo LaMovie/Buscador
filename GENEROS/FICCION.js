@@ -1,6 +1,5 @@
 var FICCION = [
   { name: "⚙️FICCION", url: "https://lamovie.github.io/Buscador/DATA.html?ficcion" }, 
-  { name: "🍿Avengers Infinity War", url: "https://drive.google.com/file/d/1-gXd9TdFVBByPuy_i-0NSbjBTd18xVQC/view?usp=drive_link" },
   { name: "🍿Infinite", url: "https://drive.google.com/file/d/1-XRFN8AjnrkBCAeUInUGV0k-C-uy0HDy/view?usp=drive_link" },
   { name: "🍿Thor Ragnarok", url: "https://drive.google.com/file/d/11lf6dy_MSUu29tLvMHtbNebRx0k2uVZU/view?usp=drive_link" },
   { name: "🍿The Truman Show", url: "https://drive.google.com/file/d/1iN26Uy2fGADWSriX22ew84Ml0ODbUfJH/view?usp=drive_link" },
@@ -38,7 +37,6 @@ var FICCION = [
   { NAME: "🍿FlatLiners", URL: "https://drive.google.com/file/d/19GN9piSvoLyI3o-Snm0NefiIBq_BxDlB/view?usp=drive_link" },
   { NAME: "🍿I Frankestein", URL: "https://drive.google.com/file/d/19PwuHZhAy_TSUcH9LrITGd_c3OmBClws/view?usp=drive_link" },
   { NAME: "🍿Animales Fantasticos 3", URL: "https://drive.google.com/file/d/1Mox6s3q0VMflHKnWeacOJZxekYbvnYEy/view?usp=drive_link" },
-  { NAME: "🍿Avengers End Game", URL: "https://drive.google.com/file/d/102H5bd-h4_BIII9bqhH89huFYhaPEI9P/view?usp=drivesdk" },
   { NAME: "🍿Hellboy 3", URL: "https://drive.google.com/file/d/11ezbIXCh-G8XGanfdBkcBTEuaK6t_zqC/view?usp=drive_link" },
   { NAME: "🍿Spiderman No Way Home", URL: "https://drive.google.com/file/d/11pHR3sxk-Yb7meZqbz8RD5nMVhb-Rx46/view?usp=drive_link" },
   { NAME: "🍿Dr Strange 2", URL: "https://drive.google.com/file/d/1vlScjrLRWtTFG-Dqu8uz6KdejL1HHZbq/view?usp=drive_link" },
@@ -60,7 +58,6 @@ var FICCION = [
   { NAME: "🍿El Hoyo 2", URL: "https://drive.google.com/file/d/1TC0MlmPnBVvddiRVL07IBiUeyRXebtqp/view?usp=drivesdk" },
   { NAME: "🍿Hellboy 4", URL: "https://drive.google.com/file/d/1um6g1ATDsUX1seOn1s_k41raQkeQP6K_/view?usp=drivesdk" },
   { NAME: "🍿Alice Subservience", URL: "https://drive.google.com/file/d/10Hv-B3zOtGj85FUOXIo3FQFn9Ti_QkIr/view?usp=drivesdk" },
-  { NAME: "🍿Avengers La Era De Ultron", URL: "https://drive.google.com/file/d/1mWUVNFyGjPSceiRu7Jj12msIaZRdYbqn/view?usp=drivesdk" },
   { NAME: "🍿Venom 3", URL: "https://drive.google.com/file/d/1ZjWemm3wMKkjs4k3YSVb2F1QeVUMYppi/view?usp=drivesdk" },
   { name: "🍿Replicas", url: "https://u.pcloud.link/publink/show?code=XZv9raVZlOY28EQi9JzTWWbJEjF5PYeX49bX&gallery=open" },
   { name: "🍿Black Panter 2", url: "https://u.pcloud.link/publink/show?code=XZ4nKEVZRCEdMzuLDrzSJdJqeScQoyI0LgLy&gallery=open" },
