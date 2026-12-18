@@ -114,6 +114,7 @@ var COMEDY = [
   { NAME: "🍿JUNTOS Y REVUELTOS", URL: "https://latino.solo-latino.com/es/detail/movie/JMVrcy39n5GAFHCxrwUuW-Blended" }, 
   { NAME: "🍿AIDA Y VUELTA", URL: "https://latino.solo-latino.com/es/detail/movie/KUPJmrehxaarV3EMMXFxG-Aida-the-Movie" }, 
   { NAME: "🍿TOC TOC", URL: "https://latino.solo-latino.com/es/detail/movie/VBLzns5KPm8pfUl5uqMGv-Toc-Toc" },
+  { NAME: "🍿72 HORAS", URL: "https://latino.solo-latino.com/es/detail/movie/kdLEzsonN2OD4YbCOM3Np-72-HOURS" },
   { NAME: "🍿ASTERIX Y OBELIX", URL: "https://latino.solo-latino.com/es/detail/movie/fnjTbOQAaaK7zym7RJXZ2-Asterix--Obelix-The-Middle-Kingdom" },
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
