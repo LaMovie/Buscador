@@ -34,7 +34,8 @@ var baseDePeliculas = [
     { titulo: "EL PRESIDENTE CURTIS", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_18.jpg", url: "https://latino.solo-latino.com/es/detail/drama/aTJ82o0KT7WSbhBD6pAae-President-Curtis/1", esDrive: false }, 
     { titulo: "72 HORAS", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_17.jpg", url: "https://latino.solo-latino.com/es/detail/movie/kdLEzsonN2OD4YbCOM3Np-72-HOURS", esDrive: false }, 
     { titulo: "ANNA", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_01.jpg", url: "https://latino.solo-latino.com/es/detail/movie/xpA2Q2bNtYs3TWO2vFbaH-Anna", esDrive: false }, 
-    { titulo: "DOOM PATROL", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_106.jpg", url: "https://latino.solo-latino.com/es/detail/drama/MTmsPViaqQHDm0qCskvmr-Doom-Patrol-Season-1[Audio-Latino]/1", esDrive: false }
+    { titulo: "DOOM PATROL", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_106.jpg", url: "https://latino.solo-latino.com/es/detail/drama/MTmsPViaqQHDm0qCskvmr-Doom-Patrol-Season-1[Audio-Latino]/1", esDrive: false }, 
+    { titulo: "JUPITER'S LEGACY", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_J.jpg", url: "https://latino.solo-latino.com/es/detail/drama/AMuCKzWOaLu4V5t3vb2nz-Jupiters-Legacy%5BAudio-Latino%5D/1", esDrive: false }
 ];
 
 
