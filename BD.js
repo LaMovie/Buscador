@@ -1,5 +1,5 @@
 var baseDePeliculas = [
-    { titulo: "THEY WILL KILL YOU", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_27.jpg", url: "https://drive.google.com/file/d/1pWvuis59ElwxQU5ZXpkljQsnF9KwhtAk/view?usp=drivesdk", esDrive: true },
+    { titulo: "BLADE RUNNER 2099", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_61.jpg", url: "https://latino.solo-latino.com/es/detail/drama/MthXqKCMXCONfC1N8Lsoh-Blade-Runner-2099/1", esDrive: false },
     { titulo: "BODA SANGRIENTA 2", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_19.jpg", url: "https://latino.solo-latino.com/es/detail/movie/Scen4HIQ82DEwa1aXDYgf-Ready-or-Not-2-Here-I-Come", esDrive: false },
     { titulo: "VISIONQUEST", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_10.jpg", url: "https://latino.solo-latino.com/es/detail/drama/pxj9uS7n5faOTxTYMsebq-VisionQuest/1", esDrive: false },
     { titulo: "POSSESSION", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_7.jpg", url: "https://latino.solo-latino.com/es/detail/drama/keRsCHOPm5q82oyPXqOEL-Possession/1", esDrive: false },
@@ -14,10 +14,10 @@ var baseDePeliculas = [
     { titulo: "TIERRA DE MAFIA", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_99.jpg", url: "https://latino.solo-latino.com/es/detail/drama/TnGPAAqrTEHHepUKWTq8B-MobLand", esDrive: false },
     { titulo: "DIRK GENTLY", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_153.jpg", url: "https://latino.solo-latino.com/es/detail/drama/9BmxQONumy1KNNbbmGpt0-Dirk-Gentlys-Holistic-Detective-Agency-Season-1/1", esDrive: false },
     { titulo: "FUTURAMA", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_118.jpg", url: "https://latino.solo-latino.com/es/detail/drama/tHa42lElZ3P8PDRyZbtEo-Futurama-Season-1/1", esDrive: false },
-    { titulo: "ALICIA ATRAVÉS DEL ESPEJO", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_1.jpg", url: "https://www.dropbox.com/scl/fi/5hanae80xew92ukghind1/ALICIA-A-TRAV-S-DEL-ESPEJO.mp4?rlkey=u4ir0suyn5komggck33n302t9&st=klwhgii7&dl=0", esDrive: true },
+    { titulo: "ALICIA ATRAVÉS DEL ESPEJO", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_1.jpg", url: "https://latino.solo-latino.com/es/detail/movie/fHp4chw4LXRGlO7KVLedm-Alice-in-Wonderland-Through-the-Looking-Glass", esDrive: false },
     { titulo: "INSIDIOUS", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_39.jpg", url: "https://latino.solo-latino.com/es/detail/movie/hPFISrTZvs8br50pamppW-Insidious-The-Red-Door", esDrive: false },
-    { titulo: "DULCE SABOR A MUERTE", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_11.jpg", url: "https://latino.solo-latino.com/es/detail/movie/8CIkfm9DjqZ7CijArTAq6-Ice-Cream-Man", esDrive: false },
-    { titulo: "NOVOCAINE", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_55.jpg", url: "https://drive.google.com/file/d/1nrGqoPR0FhL5kRN7GXjsdCImWN5kx0bT/view?usp=drivesdk", esDrive: true },
+    { titulo: "SACRIFICIO", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_6.jpg", url: "https://latino.solo-latino.com/es/detail/movie/0fXKGLxHlWHjodWBDWzVZ-Sacrifice", esDrive: false },
+    { titulo: "NOVOCAINE", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_55.jpg", url: "https://latino.solo-latino.com/es/detail/movie/8llGmylhmFlnA7ZCeKiZd-Novocaine", esDrive: false },
     { titulo: "DEADPOOL", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_66.jpg", url: "https://latino.solo-latino.com/es/detail/movie/Sm4iKjSI9DVzPI7UGbcnD-Deadpool", esDrive: false }, 
     { titulo: "MICKEY 17", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_68.jpg", url: "https://latino.solo-latino.com/es/detail/movie/7q4J3O1a9zSoYoehLzJao-Mickey-17", esDrive: false },
     { titulo: "Y DONDE ESTA EL POLICIA", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_83.jpg", url: "https://latino.solo-latino.com/es/detail/movie/8pA6TQGFdomCRoUrz2mwf-The-Naked-Gun", esDrive: false },
@@ -28,5 +28,17 @@ var baseDePeliculas = [
     { titulo: "THE GRAY MAN", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_185.jpg", url: "https://drive.google.com/file/d/1U-zBTivbIV4TniRoKnFMfCVz5MUJ-GXc/view?usp=drivesdk", esDrive: true },
     { titulo: "BRICKLEBERRY", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_127.jpg", url: "https://latino.solo-latino.com/es/detail/drama/tNN9IaUvc8Xqek2jHt2Ek-Brickleberry-Season-1", esDrive: false },
     { titulo: "ALGO TERRIBLE ESTA A PUNTO DE SUCEDER", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_12.jpg", url: "https://latino.solo-latino.com/es/detail/drama/cBb8QFEOuq8D9RjT861fQ-Something-Very-Bad-Is-Going-to-Happen/1", esDrive: false },
-    { titulo: "LA CASA DEL DRAGON", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_21.jpg", url: "https://latino.solo-latino.com/es/detail/drama/fv3CdkPKbxP0JtCNSREsK-House-of-the-Dragon[Audio-Latino]/1", esDrive: false }
+    { titulo: "LA CASA DEL DRAGON", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_21.jpg", url: "https://latino.solo-latino.com/es/detail/drama/fv3CdkPKbxP0JtCNSREsK-House-of-the-Dragon[Audio-Latino]/1", esDrive: false }, 
+    { titulo: "RED ONE", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_70.jpg", url: "https://latino.solo-latino.com/es/detail/movie/qZRFYpWZnES38S9ZaQ38m-Red-One", esDrive: false }, 
+    { titulo: "FAMILY GUY", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_167.jpg", url: "https://latino.solo-latino.com/es/detail/drama/QTUVOLeIYWjsO8Fv2PcxM-Family-Guy-Season-1", esDrive: false }, 
+    { titulo: "EL PRESIDENTE CURTIS", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_18.jpg", url: "https://latino.solo-latino.com/es/detail/drama/aTJ82o0KT7WSbhBD6pAae-President-Curtis/1", esDrive: false }, 
+    { titulo: "72 HORAS", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_17.jpg", url: "https://latino.solo-latino.com/es/detail/movie/kdLEzsonN2OD4YbCOM3Np-72-HOURS", esDrive: false }, 
+    { titulo: "ANNA", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_01.jpg", url: "https://latino.solo-latino.com/es/detail/movie/xpA2Q2bNtYs3TWO2vFbaH-Anna", esDrive: false }, 
+    { titulo: "DOOM PATROL", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_106.jpg", url: "https://latino.solo-latino.com/es/detail/drama/MTmsPViaqQHDm0qCskvmr-Doom-Patrol-Season-1[Audio-Latino]/1", esDrive: false }
 ];
+
+
+
+
+
+
