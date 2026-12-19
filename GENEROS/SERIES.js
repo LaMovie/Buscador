@@ -155,7 +155,7 @@ var SERIES = [
   { NAME: "🍿DARK MATTER", URL: "https://latino.solo-latino.com/es/detail/drama/fHiTJzV8tdQjbb0aAvU6F-Dark-Matter-Season-1/1" }, 
   { NAME: "🍿EL CUERPO", URL: "https://latino.solo-latino.com/es/detail/drama/RRaWqynNn4AabH6HoSngF-The-Body/1" }, 
   { NAME: "🍿BLADE RUNNER 2099", URL: "https://latino.solo-latino.com/es/detail/drama/MthXqKCMXCONfC1N8Lsoh-Blade-Runner-2099/1" }, 
-  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿LAS BRUJAS DE MAYFAIR", URL: "https://latino.solo-latino.com/es/detail/drama/COZ6ZIuzjJ8Nbdbyjyx3N-Anne-Rices-Mayfair-Witches/1" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
