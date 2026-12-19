@@ -83,7 +83,6 @@ var ANIME = [
   { NAME: "🍿LA FIESTA DE LAS SALCHICHAS", URL: "https://latino.solo-latino.com/es/detail/movie/0zbOXBRy4mj8t3OWyycES-Sausage-Party" },
   { NAME: "🍿MAZINGER Z", URL: "https://latino.solo-latino.com/es/detail/drama/UXmuw6nicdaHYkdTHNgHN-Mazinger-Z" },
   { NAME: "🍿PAPRIKA", URL: "https://latino.solo-latino.com/es/detail/movie/4uzzrrfFkltsYeV9xVO3Z-Paprika" },
-  { NAME: "🍿AVATAR THE LAST AIRBENDER 2", URL: "https://latino.solo-latino.com/es/detail/drama/fcnb8gvDWOynT7rm0Zu8G-Avatar-The-Last-Airbender-Season-2" },
   { NAME: "🍿MADAGASCAR", URL: "https://latino.solo-latino.com/es/detail/movie/07ZApXVHbt7m3DGMPjrae-Madagascar" },
   { NAME: "🍿LOS PINGÜINOS DE MADAGASCAR", URL: "https://latino.solo-latino.com/es/detail/drama/4e5CJnLpn6tGS14J2ugZE-The-Penguins-of-Madagascar-Season-1" },
   { NAME: "🍿THE LOONEY TUNES", URL: "https://latino.solo-latino.com/es/detail/drama/yoxubwq06T8G9Ed7kGR50-The-Looney-Tunes-Show-Season-1/1" }, 

@@ -81,7 +81,8 @@ var SERIES = [
   { NAME: "🍿FERIA", URL: "https://latino.solo-latino.com/es/detail/drama/jx3RedEPuaPJGtIT4xiYn-Feria-The-Darkest-Light/1" },
   { NAME: "🍿EL PROBLEMA DE LOS 3 CUERPOS", URL: "https://latino.solo-latino.com/es/detail/drama/eZk3ptHxpvK4IAlHB1aIM-3-Body-Problem%5BAudio-Latino%5D/1" },
   { NAME: "🍿AVATAR THE LAST AIRBENDER", URL: "https://latino.solo-latino.com/es/detail/drama/SDm5mw1mVh0HogkQJijvf-Avatar-The-Last-Airbender%5BAudio-Latino%5D/1" }, 
-   { NAME: "🧋DRACULA", URL: "https://archive.org/download/moonfall-2022_202609/Dracula%2001.mp4", 
+   { NAME: "🍿AVATAR THE LAST AIRBENDER 2", URL: "https://latino.solo-latino.com/es/detail/drama/fcnb8gvDWOynT7rm0Zu8G-Avatar-The-Last-Airbender-Season-2" },
+  { NAME: "🧋DRACULA", URL: "https://archive.org/download/moonfall-2022_202609/Dracula%2001.mp4", 
    CAPS: [
       { cap: "1x01", link: "https://archive.org/download/moonfall-2022_202609/Dracula%2001.mp4" }, 
       { cap: "1x02", link: "https://archive.org/download/moonfall-2022_202609/Dracula%2002.mp4" }, 
