@@ -24,7 +24,6 @@ var ANIME = [
   { NAME: "🍿BEAVIS & BUTT", URL: "https://latino.solo-latino.com/es/detail/drama/cafrx1sH6e41UCLmp6txU-Mike-Judges-Beavis-and-Butt-Head-Season-1" },
   { NAME: "🍿BAKI", URL: "https://latino.solo-latino.com/es/detail/drama/sAtCWN1DUhW82AUKvwBXs-Baki/1" },
   { NAME: "🍿INSIDE JOB", URL: "https://latino.solo-latino.com/es/detail/drama/AnsdlTrBOeCxjNVGEVtHa-Inside-Job-Season-1" },
-  { NAME: "🍿RICK & MORTY", URL: "https://latino.solo-latino.com/es/detail/drama/VQRdS4ao3KyRBKDYFfrRo-Rick-and-Morty-Season-1/1" },
   { NAME: "🍿PINOCHO", URL: "https://latino.solo-latino.com/es/detail/movie/4JaylHzVZXrzM1I91yXeF-Buratino" },
   { NAME: "🍿RECORD OF RAGNAROK", URL: "https://latino.solo-latino.com/es/detail/drama/Gkg8pvyfX1d80dEYMbuUw-Record-of-Ragnarok/1" },
   { NAME: "🍿SUPER CROOKS", URL: "https://latino.solo-latino.com/es/detail/drama/JdWlTxzgvbK4ulIIu0tA1-Super-Crooks%5BAudio-Latino%5D/1" },
