@@ -36,7 +36,9 @@ var baseDePeliculas = [
     { titulo: "ANNA", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_01.jpg", url: "https://latino.solo-latino.com/es/detail/movie/xpA2Q2bNtYs3TWO2vFbaH-Anna", esDrive: false }, 
     { titulo: "DOOM PATROL", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_106.jpg", url: "https://latino.solo-latino.com/es/detail/drama/MTmsPViaqQHDm0qCskvmr-Doom-Patrol-Season-1[Audio-Latino]/1", esDrive: false }, 
     { titulo: "JUPITER'S LEGACY", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_J.jpg", url: "https://latino.solo-latino.com/es/detail/drama/AMuCKzWOaLu4V5t3vb2nz-Jupiters-Legacy%5BAudio-Latino%5D/1", esDrive: false }, 
-    { titulo: "LAS BRUJAS DE MAYFAIR", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_02.jpg", url: "https://latino.solo-latino.com/es/detail/drama/COZ6ZIuzjJ8Nbdbyjyx3N-Anne-Rices-Mayfair-Witches/1", esDrive: false }
+    { titulo: "LAS BRUJAS DE MAYFAIR", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_02.jpg", url: "https://latino.solo-latino.com/es/detail/drama/COZ6ZIuzjJ8Nbdbyjyx3N-Anne-Rices-Mayfair-Witches/1", esDrive: false }, 
+    { titulo: "SALEM", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_112.jpg", url: "https://latino.solo-latino.com/es/detail/drama/5xgZQlQbyjxZ2ggDIlkUb-Salem-Season-1", esDrive: false }, 
+    { titulo: "GHOSTS", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_165.jpg", url: "https://latino.solo-latino.com/es/detail/drama/wmYN3J8hhwugbQZjnwBNL-Ghosts-Season-1/1", esDrive: false }
 ];
 
 
