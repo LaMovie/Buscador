@@ -118,7 +118,7 @@ var COMEDY = [
   { NAME: "🍿TOC TOC", URL: "https://latino.solo-latino.com/es/detail/movie/VBLzns5KPm8pfUl5uqMGv-Toc-Toc" },
   { NAME: "🍿72 HORAS", URL: "https://latino.solo-latino.com/es/detail/movie/kdLEzsonN2OD4YbCOM3Np-72-HOURS" },
   { NAME: "🍿ASTERIX Y OBELIX", URL: "https://latino.solo-latino.com/es/detail/movie/fnjTbOQAaaK7zym7RJXZ2-Asterix--Obelix-The-Middle-Kingdom" },
-  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿UN MAL DIA", URL: "https://latino.solo-latino.com/es/detail/movie/G6xf6ZoHiBG9rGrKiVi2w-Bad-Day" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
