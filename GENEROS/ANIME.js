@@ -1,5 +1,6 @@
 var ANIME = [
   { name: "⚙️ANIME", url: "https://lamovie.github.io/Buscador/DATA.html?anime" }, 
+  { name: "🍿Capitan Planeta", url: "https://lamovie.github.io/CONTENIDO/CAPITAN-PLANETA.html" }, 
   { name: "🍿El Gato Con Botas", url: "https://play.vidyard.com/DgGzfbZ5VAPwAYcwcpamtU" }, 
   { name: "🍿El Rey Y Yo", url: "https://drive.google.com/file/d/1KZIgkJSebtQFy6fxFEq-6eHrJpkQJ6EE/view?usp=drivesdk" },
   { name: "🍿Pinocchio", url: "https://drive.google.com/file/d/1KDdddn9KriaFfJ1zsZ0wA4b0f4WkdZcv/view?usp=drive_link" },
