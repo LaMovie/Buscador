@@ -39,7 +39,8 @@ var baseDePeliculas = [
     { titulo: "LAS BRUJAS DE MAYFAIR", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_02.jpg", url: "https://latino.solo-latino.com/es/detail/drama/COZ6ZIuzjJ8Nbdbyjyx3N-Anne-Rices-Mayfair-Witches/1", esDrive: false }, 
     { titulo: "SALEM", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_112.jpg", url: "https://latino.solo-latino.com/es/detail/drama/5xgZQlQbyjxZ2ggDIlkUb-Salem-Season-1", esDrive: false }, 
     { titulo: "GHOSTS", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_165.jpg", url: "https://latino.solo-latino.com/es/detail/drama/wmYN3J8hhwugbQZjnwBNL-Ghosts-Season-1/1", esDrive: false }, 
-    { titulo: "UN MAL DIA", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_03.jpg", url: "https://latino.solo-latino.com/es/detail/movie/G6xf6ZoHiBG9rGrKiVi2w-Bad-Day", esDrive: false }
+    { titulo: "UN MAL DIA", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_03.jpg", url: "https://latino.solo-latino.com/es/detail/movie/G6xf6ZoHiBG9rGrKiVi2w-Bad-Day", esDrive: false }, 
+    { titulo: "ABIGAIL", img: "https://lamovie.github.io/La-Movie-Delux/IMG/imagen_34.jpg", url: "https://latino.solo-latino.com/es/detail/movie/87559-Abigail", esDrive: false }
 ];
 
 
