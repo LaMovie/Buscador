@@ -102,6 +102,7 @@ var SERIES = [
       { cap: "1899-8", link: "https://www.dropbox.com/scl/fi/hxrlcapb0wvsv10y6vjsf/1899-08.mp4?rlkey=laghr3pc8dj6kpcjr5fla4npx&st=fcwg3wbi&dl=0" }
     ]
   }, 
+  { NAME: "🍿THE OA", URL: "https://latino.solo-latino.com/es/detail/drama/EgZycAlTytoAwTG2UxTEP-The-OA-Season-1/1" }, 
   { NAME: "🍿JUEGO DE TRONOS", URL: "https://latino.solo-latino.com/es/detail/drama/uf5jenYNRHVO6dKZpo3JY-Game-of-Thrones-Season-1/1" },
   { NAME: "🍿TIERRA DE MAFIA", URL: "https://latino.solo-latino.com/es/detail/drama/TnGPAAqrTEHHepUKWTq8B-MobLand" },
   { NAME: "🍿OUTLANDER", URL: "https://latino.solo-latino.com/es/detail/drama/SC5e4d5u7ZQBPnkhz675G-Outlander-Season-1/1" },
@@ -159,7 +160,6 @@ var SERIES = [
   { NAME: "🍿BLADE RUNNER 2099", URL: "https://latino.solo-latino.com/es/detail/drama/MthXqKCMXCONfC1N8Lsoh-Blade-Runner-2099/1" }, 
   { NAME: "🍿LAS BRUJAS DE MAYFAIR", URL: "https://latino.solo-latino.com/es/detail/drama/COZ6ZIuzjJ8Nbdbyjyx3N-Anne-Rices-Mayfair-Witches/1" }, 
   { NAME: "🍿SWEETPEA", URL: "https://latino.solo-latino.com/es/detail/drama/kwqJil6B8k47aAE00OFQB-Sweetpea/1" }, 
-  { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
