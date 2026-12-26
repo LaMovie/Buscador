@@ -215,7 +215,7 @@ var FICCION = [
   { NAME: "🍿LA LEYENDA DEL DRAGÓN BLANCO", URL: "https://latino.solo-latino.com/es/detail/movie/8Wl5ONWePYQ5aytXT6Ndp-Legend-of-the-White-Dragon" }, 
   { NAME: "🍿EL DIA DEL FIN DEL MUNDO", URL: "https://latino.solo-latino.com/es/detail/movie/AD4k3xefiFkSpnc9qj8JN-Greenland" }, 
   { NAME: "🍿DUNE", URL: "https://latino.solo-latino.com/es/detail/movie/X57RhNmpWam9a3mmDywFk-Dune" },
-  { NAME: "🍿", URL: "" }, 
+  { NAME: "🍿HOPE", URL: "https://latino.solo-latino.com/es/detail/movie/lN3GPuEHx0TjvAiQ8QRj6-Hope" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
