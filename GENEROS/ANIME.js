@@ -132,7 +132,7 @@ var ANIME = [
   { NAME: "🍿JUJUTSU KAISEN", URL: "https://latino.solo-latino.com/es/detail/drama/gCt2oc0DFw51NrR5EAVrx-Jujutsu-Kaisen/1" }, 
   { NAME: "🍿TOKYO REVENGERS", URL: "https://latino.solo-latino.com/es/detail/drama/EMtOUFCaUKnpLdLeFvOC0-Tokyo-Revengers/1" }, 
   { NAME: "🍿DEVILS CREST", URL: "https://latino.solo-latino.com/es/detail/drama/etF71soYXgyB1GW27SAAU-Devils-Crest/1" }, 
-  { NAME: "🍿THE EXILED HEAVY KNIGHT KNOWS HOW TO GAME THE SYSTEM", URL: "https://latino.solo-latino.com/es/detail/drama/caWZiugPZy2i8686JOUHY-The-Exiled-Heavy-Knight-Knows-How-to-Game-the-Syst/1" }, 
+  { NAME: "🍿THE EXILED HEAVY KNIGHT", URL: "https://latino.solo-latino.com/es/detail/drama/caWZiugPZy2i8686JOUHY-The-Exiled-Heavy-Knight-Knows-How-to-Game-the-Syst/1" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
   { NAME: "🍿", URL: "" }, 
