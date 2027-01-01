@@ -17,7 +17,6 @@
   { NAME: "🌐DOOMSDAY", URL: "https://lamovie.github.io/PRE-ESTRENOS/"}, 
   { NAME: "🌐JUMANJI 3", URL: "https://lamovie.github.io/PRE-ESTRENOS/"}, 
   { NAME: "🌐DUNE 3", URL: "https://lamovie.github.io/PRE-ESTRENOS/"}, 
-  { NAME: "🌐HOPE", URL: "https://lamovie.github.io/PRE-ESTRENOS/"}, 
   { NAME: "🌐GODZILLA MINUS CERO", URL: "https://lamovie.github.io/PRE-ESTRENOS/"}
  ];
  
